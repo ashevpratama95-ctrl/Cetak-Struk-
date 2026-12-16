@@ -1,0 +1,26 @@
+{
+  "name": "Cetak Struk PLN",
+  "short_name": "Struk PLN",
+  "description": "Aplikasi Cetak Struk Tagihan Listrik PLN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D5DA6",
+  "theme_color": "#0D5DA6",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/PrpdR7Jz/1794613844818.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.postimg.cc/PrpdR7Jz/1794613844818.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
